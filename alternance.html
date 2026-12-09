@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon alternance - Loïc Paskiewicz | BTS SIO SISR</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --accent-hover: #2980b9;
+            --bg-color: #f8f9fa;
+            --section-bg: #ffffff;
+            --text-color: #333333;
+            --text-light: #666666;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            align-items: center;
+        }
+        .logo { font-weight: bold; font-size: 1.2rem; color: var(--primary-color); text-decoration: none; }
+        .nav-links a { text-decoration: none; color: var(--text-color); margin-left: 30px; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--accent-color); }
+
+        /* Section */
+        section { padding: 120px 20px 60px; max-width: 900px; margin: 0 auto; }
+        .section-title { color: var(--primary-color); font-size: 2rem; text-align: center; margin-bottom: 40px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background: var(--accent-color); margin: 15px auto 0; }
+
+        /* Blocs de texte */
+        .block {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border-top: 4px solid var(--accent-color);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        .block h2 { color: var(--primary-color); font-size: 1.4rem; margin-bottom: 15px; }
+        .block p { color: var(--text-light); margin-bottom: 15px; }
+        .block p:last-child { margin-bottom: 0; }
+
+        .back { display: inline-block; margin-top: 10px; color: var(--accent-color); text-decoration: none; font-weight: 600; }
+        .back:hover { color: var(--accent-hover); }
+
+        footer { background-color: var(--primary-color); color: white; text-align: center; padding: 30px 20px; margin-top: 20px; }
+
+        @media (max-width: 768px) {
+            nav { flex-direction: column; padding: 15px; }
+            .nav-links { margin-top: 15px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .nav-links a { margin: 0 5px; font-size: 0.9rem; }
+            section { padding-top: 170px; }
+            .block { padding: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="index.html">Loïc Paskiewicz</a>
+        <div class="nav-links">
+            <a href="index.html#accueil">Accueil</a>
+            <a href="cv.html">Mon CV</a>
+            <a href="index.html#formation">Formation BTS</a>
+            <a href="alternance.html" class="active">Mon alternance</a>
+            <a href="realisations.html">Réalisations</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="alternance">
+        <h1 class="section-title">Mon alternance</h1>
+
+        <div class="block">
+            <h2>Présentation de mon alternance</h2>
+            <p>J’ai commencé mon alternance chez CAR Avenue le 1er septembre 2025 en tant qu’apprenti administrateur systèmes et réseaux. Même en ayant quelques bases en informatique, cette alternance est très bénéfique pour moi. En effet je découvre pleins de choses, je peux poser mes questions, et je prends de l’expérience. Je suis bien entouré, mes collègues répondent toujours présent pour m’aider. On me fait confiance et je touche à pleins de choses. Cela me permet de m’épanouir professionnellement.</p>
+        </div>
+
+        <div class="block">
+            <h2>Présentation de l’entreprise et du parc informatique</h2>
+            <p>CAR Avenue est un groupe automobile qui dispose de plusieurs marques comme Peugeot, Citroën, DS, Fiat, BMW, Mercedes, Nissan, Toyota, Xpeng. Les concessions se trouvent en France, Belgique, Luxembourg, Allemagne. Le service informatique est situé à Metz au technopole. Le groupe compte environ 3000 utilisateurs. La majorité des serveurs sont sous Windows Server, et la gestion des utilisateurs se fait via Active Directory. Les PC sont sous Windows, les imprimantes sont gérées via un serveur d’impression et la plupart sont sous contrat avec Lexmark. Cela veut dire que nous avons accès à des interventions de techniciens en cas de problèmes, et la commande des consommables se fait de façon automatique. Le groupe fait parfois appel à des prestataires pour installer des baies, des prises ethernet ou des prises électriques pour les différents équipements.</p>
+        </div>
+
+        <div class="block">
+            <h2>Mon rôle dans l’entreprise</h2>
+            <p>Je fais partie du support informatique de l’entreprise. Notre équipe se compose de quatre administrateurs (dont un manager), un chargé de projet pour la partie réseau, et un responsable du service informatique. J’aide les vendeurs, les conseillers, les directeurs et les mécaniciens au quotidien. Ils peuvent faire des tickets via une page web ou nous joindre directement par téléphone. J’ai plusieurs comptes administrateur pour accéder à différents serveurs. Nous pratiquons le « tiering », c’est à dire que nous avons des comptes administrateur qui sont destinés à des tâches bien précises. Par exemple mon compte « Workstation » me permet de lancer des installations ou de manipuler des choses sur les PC des utilisateurs (via TeamViewer) en mode administrateur, et mon compte « Server » me permet de me connecter aux différents serveurs. Cette pratique permet de limiter les risques en cas de piratage de compte.</p>
+            <p>Je suis récemment parti tout seul en intervention sur un site à Hagondange afin d’installer des imprimantes et des ordinateurs que j’avais configuré au préalable. Tout s’est bien passé, même si j’étais stressé à l’idée de me retrouver seul sur le terrain. Mais mes collègues sont présents, même à distance, pour répondre à mes questions. J’ai aussi dû intervenir dans une baie afin de brasser certaines prises ethernet. Parfois je suis amené à rédiger des procédures. En effet, j’ai dû contacter l’éditeur d’un logiciel afin d’avoir plus d’informations sur la façon de procéder à une installation. Une fois que j’ai eu les informations nécessaires et que l’installation était effectuée j’ai rédigé une procédure afin que mes collègues puissent également installer ce logiciel si besoin.</p>
+        </div>
+
+        <a class="back" href="index.html">← Retour à l'accueil</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Loïc Paskiewicz - Tous droits réservés. | Mentions légales | Ce site utilise la politique de cookies de GitHub</p>
+    </footer>
+
+</body>
+</html>
