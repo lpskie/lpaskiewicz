@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille technologique - Loïc Paskiewicz | BTS SIO SISR</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --accent-hover: #2980b9;
+            --bg-color: #f8f9fa;
+            --section-bg: #ffffff;
+            --text-color: #333333;
+            --text-light: #666666;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            align-items: center;
+        }
+        .logo { font-weight: bold; font-size: 1.2rem; color: var(--primary-color); text-decoration: none; }
+        .nav-links a { text-decoration: none; color: var(--text-color); margin-left: 30px; font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--accent-color); }
+
+        /* Section */
+        section { padding: 120px 20px 60px; max-width: 900px; margin: 0 auto; }
+        .section-title { color: var(--primary-color); font-size: 2rem; text-align: center; margin-bottom: 40px; position: relative; }
+        .section-title::after { content: ''; display: block; width: 50px; height: 3px; background: var(--accent-color); margin: 15px auto 0; }
+
+        /* Bloc de texte */
+        .block {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border-top: 4px solid var(--accent-color);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        .block p { color: var(--text-light); margin-bottom: 15px; }
+        .block p:last-child { margin-bottom: 0; }
+        .block a { color: var(--accent-color); font-weight: 600; text-decoration: none; border-bottom: 1px solid transparent; }
+        .block a:hover { color: var(--accent-hover); border-bottom-color: var(--accent-hover); }
+
+        .back { display: inline-block; margin-top: 10px; color: var(--accent-color); text-decoration: none; font-weight: 600; }
+        .back:hover { color: var(--accent-hover); }
+
+        footer { background-color: var(--primary-color); color: white; text-align: center; padding: 30px 20px; margin-top: 20px; }
+
+        @media (max-width: 768px) {
+            nav { flex-direction: column; padding: 15px; }
+            .nav-links { margin-top: 15px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+            .nav-links a { margin: 0 5px; font-size: 0.9rem; }
+            section { padding-top: 170px; }
+            .block { padding: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="index.html">Loïc Paskiewicz</a>
+        <div class="nav-links">
+            <a href="index.html#accueil">Accueil</a>
+            <a href="cv.html">Mon CV</a>
+            <a href="index.html#formation">Formation BTS</a>
+            <a href="alternance.html">Mon alternance</a>
+            <a href="realisations.html">Réalisations</a>
+            <a href="veille.html" class="active">Veille technologique</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="veille">
+        <h1 class="section-title">Veille technologique</h1>
+
+        <div class="block">
+            <p>Pour faire ma veille technologique, je consulte beaucoup les médias, que ce soit des articles, des vidéos ou des podcasts.</p>
+
+            <p>J’utilise les réseaux sociaux, comme Facebook ou BlueSky, pour suivre des médias spécialisés tels que
+                <a href="https://www.cowcotland.com/" target="_blank" rel="noopener">Cowcotland</a>,
+                <a href="https://www.frandroid.com/" target="_blank" rel="noopener">Frandroid</a>,
+                <a href="https://www.clubic.com/" target="_blank" rel="noopener">Clubic</a>,
+                <a href="https://www.generation-nt.com/" target="_blank" rel="noopener">Generation-NT</a>,
+                <a href="https://korben.info/" target="_blank" rel="noopener">Korben</a>,
+                <a href="https://www.lesnumeriques.com/" target="_blank" rel="noopener">LesNumeriques</a>,
+                <a href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>
+                et d’autres.</p>
+
+            <p>J’utilise également <a href="https://www.phoenixjp.info/" target="_blank" rel="noopener">PhoenixJP</a>, un outil de veille centralisée qui permet d’agréger ses propres sources afin de suivre les nouveaux articles au fil de la journée.</p>
+
+            <p>Voici par exemple
+                <a href="https://www.phoenixjp.info/news/fr/dashboard?l=COWCOT&amp;l=CLUBIC&amp;l=GKULT&amp;l=GINJFO&amp;l=LNUMERIQ&amp;r=FRANDROID&amp;r=GENNT&amp;r=KORBEN&amp;r=NOFRAG&amp;r=MACGEN&amp;r=IPHON" target="_blank" rel="noopener">un lien qui redirige vers mon interface</a>.</p>
+
+            <p>Côté vidéo, je suis plusieurs chaînes YouTube, comme celles de
+                <a href="https://www.youtube.com/@Hardwareunboxed/videos" target="_blank" rel="noopener">Hardware Unboxed</a>,
+                <a href="https://www.youtube.com/@Cookieconnect%C3%A9/videos" target="_blank" rel="noopener">Cookie connecté</a>,
+                <a href="https://www.youtube.com/@hugodecrypteactus/videos" target="_blank" rel="noopener">HugoDécrypte</a>,
+                <a href="https://www.youtube.com/@mkbhd" target="_blank" rel="noopener">Marques Brownlee</a>,
+                <a href="https://www.youtube.com/@Nowtech/videos" target="_blank" rel="noopener">Nowtech</a>,
+                <a href="https://www.youtube.com/@siliconcarnepod/videos" target="_blank" rel="noopener">Silicon Carne</a>
+                et d’autres.</p>
+
+            <p>Enfin, je complète ma veille avec la radio, la presse quotidienne et certains magazines (en version papier ou numérique), comme Canard PC et Canard PC Hardware.</p>
+        </div>
+
+        <a class="back" href="index.html">← Retour à l'accueil</a>
+    </section>
+
+    <footer>
+        <p>© 2026 Loïc Paskiewicz - Tous droits réservés. | Mentions légales | Ce site utilise la politique de cookies de GitHub</p>
+    </footer>
+
+</body>
+</html>
